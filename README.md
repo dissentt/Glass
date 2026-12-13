@@ -1,3 +1,5 @@
+<img width="1280" height="720" alt="2026-12-13 04-35-51 - Trim (3)" src="https://github.com/user-attachments/assets/b5b25f32-8d76-4958-9afd-af917b3d24ba" />
+
 # Glass
 Official releases and updates for Glass
 # 🫧 Glass
