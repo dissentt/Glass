@@ -23,7 +23,7 @@ Designed around the Liquid Glass aesthetic, Glass transforms the way you interac
 
 ## 🖥️ Requirements
 
-- Windows 11
+- Windows 11/10
 - A 64-bit Windows system
 
 ## 📥 Download
